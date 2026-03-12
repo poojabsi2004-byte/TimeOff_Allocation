@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+bsi_timeoff_allocation.access_bsi_timeoff_allocation_wizard,access_bsi_timeoff_allocation_wizard,bsi_timeoff_allocation.model_bsi_timeoff_allocation_wizard,base.group_user,1,1,1,1

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="bsi_timeoff_allocation_wizard_form_view" model="ir.ui.view">
+        <field name="name">bsi.timeoff.allocation.form</field>
+        <field name="model">bsi.timeoff.allocation.wizard</field>
+
+        <field name="arch" type="xml" >
+            <form string="Allocation">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="employee_ids" widget="many2many_tags" />
+                        <field name="holiday_status_id" />
+                        <field name="allocation" />
+                        <field name="start_date"/>
+                        <field name="end_date"/>
+                    </group>
+                    <footer>
+                        <button name="action_create_allocation" type="object" string="Create Allocation" class="btn-primary"/>
+                        <button string="Cancel" special="cancel" class="btn-secondary"/>
+                    </footer>
+                </sheet>
+            </form>
+        </field>
+
+    </record>
+
+    <record id="bsi_timeoff_allocation_wizard_view_action" model="ir.actions.act_window">
+        <field name="name">Time Off</field>
+        <field name="res_model">bsi.timeoff.allocation.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="bsi_timeoff_allocation_wizard_form_view" />
+        <field name="target">new</field>
+    </record> 
+
+    <menuitem id="timeoff_allocation_wizard_submenu" name="Allocation wizard" action="bsi_timeoff_allocation_wizard_view_action" parent="bsi_timeoff_allocation.timeoff_allocation_root_menu" sequence="10"/>
+
+</odoo>
