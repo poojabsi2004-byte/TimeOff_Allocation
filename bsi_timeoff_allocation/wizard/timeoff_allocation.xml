@@ -12,7 +12,7 @@
                         <field name="name"/>
                         <field name="employee_ids" widget="many2many_tags" />
                         <field name="holiday_status_id" />
-                        <field name="allocation" />
+                        <field name="number_of_days_display" />
                         <field name="start_date"/>
                         <field name="end_date"/>
                     </group>
@@ -34,6 +34,6 @@
         <field name="target">new</field>
     </record> 
 
-    <menuitem id="timeoff_allocation_wizard_submenu" name="Allocation wizard" action="bsi_timeoff_allocation_wizard_view_action" parent="bsi_timeoff_allocation.timeoff_allocation_root_menu" sequence="10"/>
-
+    <menuitem id="multiple_timeoff_allocation_wizard_submenu" name="Multiple Allocation" action="bsi_timeoff_allocation_wizard_view_action"
+    parent="hr_holidays.menu_hr_holidays_management" sequence="15"/>
 </odoo>
